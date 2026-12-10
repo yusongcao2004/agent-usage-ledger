@@ -1,0 +1,2 @@
+{"request":"reset-01","task":"main","parent":null,"seq":1,"time":"2040-04-15T23:59:00Z","usage":{"input":8,"cached":3,"output":2},"cumulative":{"input":8,"cached":3,"output":2}}
+{"request":"reset-02","task":"main","parent":null,"seq":2,"time":"2040-04-16T00:01:00Z","usage":{"input":2,"cached":1,"output":1},"cumulative":{"input":2,"cached":1,"output":1}}

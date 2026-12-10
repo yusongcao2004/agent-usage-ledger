@@ -1,0 +1,5 @@
+{"request":"req-01","task":"main","parent":null,"seq":1,"time":"2040-04-15T23:55:00Z","usage":{"input":12,"cached":4,"output":3},"cumulative":{"input":12,"cached":4,"output":3}}
+{"request":"req-02","task":"branch","parent":"main","seq":1,"time":"2040-04-16T00:58:00+01:00","usage":{"input":6,"cached":2,"output":1},"cumulative":{"input":6,"cached":2,"output":1}}
+{"request":"req-03","task":"main","parent":null,"seq":2,"time":"2040-04-16T00:04:00Z","usage":{"input":5,"cached":5,"output":2},"cumulative":{"input":17,"cached":9,"output":5}}
+{"request":"req-04","task":"branch","parent":"main","seq":2,"time":"2040-04-16T00:06:00Z","usage":{"input":7,"cached":0,"output":3},"cumulative":{"input":13,"cached":2,"output":4}}
+{"request":"req-02","task":"branch","parent":"main","seq":1,"time":"2040-04-16T00:58:00+01:00","usage":{"input":6,"cached":2,"output":1},"cumulative":{"input":6,"cached":2,"output":1}}
