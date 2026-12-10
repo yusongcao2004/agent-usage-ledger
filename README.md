@@ -1,5 +1,7 @@
 # Agent usage ledger
 
+English · [简体中文](README.zh-CN.md) · [Deutsch](README.de.md)
+
 I use this tool to catch mistakes that a daily total can hide, such as a task counter resetting at midnight. It checks each request against its task's running counters, then prints daily totals in UTC. The event format and sample data are synthetic.
 
 ## Run it
